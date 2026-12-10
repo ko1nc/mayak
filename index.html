@@ -249,6 +249,10 @@
           ▶ Перейти к разбору основных мифов
         </a>
 
+        <a href="https://t.me/wwwvvma" target="_blank" rel="noopener" onclick="trackGoal('quiz_to_telegram')" class="block w-full rosta-btn bg-inkDark hover:bg-stone-800 text-white font-heading uppercase text-base sm:text-lg py-3.5 px-6 font-bold tracking-wider text-center">
+          Встретимся в Telegram, товарищ →
+        </a>
+
         <button type="button" onclick="restartQuiz()" class="text-xs font-semibold uppercase tracking-widest text-stone-500 hover:text-inkDark underline pt-1">
           Пройти тест заново
         </button>
@@ -270,11 +274,12 @@
         Большой день Маяковского
       </a>
 
-      <nav class="hidden xl:flex items-center gap-8 text-sm font-medium text-stone-600 whitespace-nowrap">
+      <nav class="hidden xl:flex items-center gap-7 text-sm font-medium text-stone-600 whitespace-nowrap">
         <a href="#programs" class="hover:text-brandRed transition">Программы</a>
         <a href="#details" class="hover:text-brandRed transition">О спектаклях</a>
         <a href="#gov" class="hover:text-brandRed transition">Школам и ДК (44-ФЗ)</a>
         <a href="#video" class="hover:text-brandRed transition">Видео</a>
+        <a href="#news" class="hover:text-brandRed transition">Дневник проекта</a>
         <a href="#reviews" class="hover:text-brandRed transition">Благодарности</a>
       </nav>
 
@@ -367,6 +372,17 @@
                 <span class="text-xs uppercase tracking-wider text-brandRed font-bold">27 января, ср, 19:30</span>
                 <p class="font-semibold text-sm sm:text-base text-inkDark">«Лиля Брик. Искусство быть желанной» (18+)</p>
                 <p class="text-xs text-stone-600">«Книги и кофе»</p>
+              </div>
+              <span class="shrink-0 bg-stone-200/80 text-stone-600 font-heading uppercase text-xs sm:text-sm px-4 py-2 rounded-sm tracking-wider text-center select-none">
+                Билеты скоро
+              </span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 pt-3">
+              <div>
+                <span class="text-xs uppercase tracking-wider text-brandRed font-bold">29 января, пт, 19:00</span>
+                <p class="font-semibold text-sm sm:text-base text-inkDark">«Есенин vs Маяковский: Поэтическая дуэль» (14+)</p>
+                <p class="text-xs text-stone-600">Ресторан Wine&amp;Dine</p>
               </div>
               <span class="shrink-0 bg-stone-200/80 text-stone-600 font-heading uppercase text-xs sm:text-sm px-4 py-2 rounded-sm tracking-wider text-center select-none">
                 Билеты скоро
@@ -777,6 +793,31 @@
     </div>
   </section>
 
+  <!-- Блок: Дневник проекта (синхронизируется с Telegram @wwwvvma без VPN) -->
+  <section id="news" class="py-16 sm:py-20 bg-white border-b border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+        <h2 class="font-heading text-3xl sm:text-5xl uppercase font-bold text-inkDark">Дневник проекта</h2>
+        <a href="https://t.me/wwwvvma" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-inkDark hover:bg-brandRed text-white font-heading uppercase tracking-wider text-sm px-5 py-3 rounded-sm transition shrink-0">
+          Открыть канал в Telegram →
+        </a>
+      </div>
+
+      <!-- Сетка новостей (наполняется из локального news/posts.json — работает в РФ без VPN) -->
+      <div id="newsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="col-span-full text-center py-8 text-sm text-stone-500">
+          Загрузка новостей...
+        </div>
+      </div>
+
+      <div id="newsMoreWrap" class="hidden mt-8 text-center">
+        <button type="button" id="newsMoreBtn" onclick="toggleMoreNews()" class="bg-bgWarm hover:bg-stone-200 border border-stone-300 text-inkDark font-heading uppercase tracking-wider text-sm px-7 py-3 rounded-sm transition">
+          Показать все новости
+        </button>
+      </div>
+    </div>
+  </section>
+
   <!-- Блок: 8 Благодарственных писем -->
   <section id="reviews" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-8">
     <div class="mb-10">
@@ -946,9 +987,120 @@
         link.href = PERSONAL_MAX_LINK;
       });
       checkSecretQuizRoute();
+      loadNewsFeed();
     });
 
     window.addEventListener('hashchange', checkSecretQuizRoute);
+
+    // =========================================================================
+    // ЛЕНТА НОВОСТЕЙ ИЗ ЛОКАЛЬНОГО news/posts.json (РАБОТАЕТ В РФ БЕЗ VPN)
+    // =========================================================================
+    let allNewsPosts = [];
+    let showAllNews = false;
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function formatPostText(text) {
+      return escapeHtml(text).replace(/\n/g, '<br>');
+    }
+
+    function renderNewsCards() {
+      const grid = document.getElementById('newsGrid');
+      const moreWrap = document.getElementById('newsMoreWrap');
+      const moreBtn = document.getElementById('newsMoreBtn');
+      if (!grid) return;
+
+      if (!allNewsPosts.length) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-bgWarm border border-stone-200 rounded-xl p-8 text-center space-y-2">
+            <p class="font-heading text-xl uppercase font-bold text-inkDark">Скоро здесь появятся свежие новости</p>
+            <p class="text-sm text-stone-600">Фотоотчёты с показов, закулисье и анонсы публикуются в канале <a href="https://t.me/wwwvvma" target="_blank" rel="noopener" class="text-brandRed font-semibold hover:underline">@wwwvvma</a> и автоматически обновляются здесь.</p>
+          </div>`;
+        if (moreWrap) moreWrap.classList.add('hidden');
+        return;
+      }
+
+      const visible = showAllNews ? allNewsPosts : allNewsPosts.slice(0, 3);
+      grid.innerHTML = visible.map((post, idx) => {
+        const rawText = post.text || '';
+        const isLong = rawText.length > 240;
+        const shortText = isLong ? rawText.slice(0, 240).trim() + '…' : rawText;
+
+        const imgHtml = post.image
+          ? `<div onclick="openImage('${escapeHtml(post.image)}')" class="cursor-pointer aspect-[4/3] bg-stone-100 overflow-hidden relative border-b border-stone-200">
+               <img src="${escapeHtml(post.image)}" loading="lazy" alt="Новость проекта Большой день Маяковского" class="w-full h-full object-cover">
+               ${post.has_video ? '<span class="absolute bottom-3 left-3 bg-inkDark/85 text-white font-heading uppercase text-xs px-2.5 py-1 rounded tracking-wider">▶ Видео в Telegram</span>' : ''}
+             </div>`
+          : '';
+
+        const textHtml = rawText
+          ? `<div class="text-sm text-stone-700 leading-relaxed space-y-2">
+               <p id="news-text-${idx}">${formatPostText(shortText)}</p>
+               ${isLong ? `<button type="button" onclick="expandNewsText(${idx}, this)" class="text-xs font-semibold uppercase tracking-wider text-brandRed hover:underline">Читать полностью</button>` : ''}
+             </div>`
+          : '';
+
+        return `
+          <article class="bg-bgWarm rounded-xl border border-stone-200 overflow-hidden flex flex-col justify-between card-hover">
+            <div>
+              ${imgHtml}
+              <div class="p-6 space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-brandRed">${escapeHtml(post.date || 'Новость')}</span>
+                  ${post.has_video && !post.image ? '<span class="text-xs font-semibold text-stone-500">▶ Видео</span>' : ''}
+                </div>
+                ${textHtml}
+              </div>
+            </div>
+            <div class="px-6 pb-5 pt-2 flex items-center justify-between border-t border-stone-200/70">
+              <a href="${escapeHtml(post.url || 'https://t.me/wwwvvma')}" target="_blank" rel="noopener" class="text-xs font-heading uppercase tracking-wider font-bold text-inkDark hover:text-brandRed transition">
+                Оригинал в Telegram →
+              </a>
+            </div>
+          </article>`;
+      }).join('');
+
+      if (moreWrap && moreBtn) {
+        if (allNewsPosts.length > 3) {
+          moreWrap.classList.remove('hidden');
+          moreBtn.innerText = showAllNews ? 'Свернуть новости' : `Показать все новости (${allNewsPosts.length})`;
+        } else {
+          moreWrap.classList.add('hidden');
+        }
+      }
+    }
+
+    function expandNewsText(idx, btn) {
+      const post = allNewsPosts[idx];
+      const el = document.getElementById('news-text-' + idx);
+      if (!post || !el) return;
+      el.innerHTML = formatPostText(post.text || '');
+      if (btn) btn.remove();
+    }
+
+    function toggleMoreNews() {
+      showAllNews = !showAllNews;
+      renderNewsCards();
+    }
+
+    async function loadNewsFeed() {
+      try {
+        const res = await fetch('news/posts.json?v=' + Math.floor(Date.now() / 300000), { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        allNewsPosts = Array.isArray(data.posts) ? data.posts : [];
+        renderNewsCards();
+      } catch (e) {
+        allNewsPosts = [];
+        renderNewsCards();
+      }
+    }
 
     // =========================================================================
     // АНТИБОТ-ЗАЩИТА КВИЗА И ЗАЩИЩЁННАЯ ОТПРАВКА ЦЕЛИ 679113131
