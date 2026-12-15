@@ -326,16 +326,6 @@
           <div class="space-y-3 divide-y divide-amber-200/80">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
               <div>
-                <span class="text-xs uppercase tracking-wider text-brandRed font-bold">14 декабря, пн, 15:15</span>
-                <p class="font-semibold text-sm sm:text-base text-inkDark">«Маяковский — икона стиля» (12+)</p>
-              </div>
-              <span class="shrink-0 bg-stone-200/80 text-stone-600 font-heading uppercase text-xs sm:text-sm px-4 py-2 rounded-sm tracking-wider text-center select-none">
-                Закрытый показ
-              </span>
-            </div>
-
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 pt-3">
-              <div>
                 <span class="text-xs uppercase tracking-wider text-brandRed font-bold">8 января, пт, 19:00</span>
                 <p class="font-semibold text-sm sm:text-base text-inkDark">«Маяковский — икона стиля» (12+)</p>
                 <p class="text-xs text-stone-600">Книжный магазин «Все свободны»</p>
@@ -810,11 +800,6 @@
         </div>
       </div>
 
-      <div id="newsMoreWrap" class="hidden mt-8 text-center">
-        <button type="button" id="newsMoreBtn" onclick="toggleMoreNews()" class="bg-bgWarm hover:bg-stone-200 border border-stone-300 text-inkDark font-heading uppercase tracking-wider text-sm px-7 py-3 rounded-sm transition">
-          Показать все новости
-        </button>
-      </div>
     </div>
   </section>
 
@@ -996,7 +981,6 @@
     // ЛЕНТА НОВОСТЕЙ ИЗ ЛОКАЛЬНОГО news/posts.json (РАБОТАЕТ В РФ БЕЗ VPN)
     // =========================================================================
     let allNewsPosts = [];
-    let showAllNews = false;
 
     function escapeHtml(str) {
       return String(str || '')
@@ -1012,8 +996,6 @@
 
     function renderNewsCards() {
       const grid = document.getElementById('newsGrid');
-      const moreWrap = document.getElementById('newsMoreWrap');
-      const moreBtn = document.getElementById('newsMoreBtn');
       if (!grid) return;
 
       if (!allNewsPosts.length) {
@@ -1022,11 +1004,10 @@
             <p class="font-heading text-xl uppercase font-bold text-inkDark">Скоро здесь появятся свежие новости</p>
             <p class="text-sm text-stone-600">Фотоотчёты с показов, закулисье и анонсы публикуются в канале <a href="https://t.me/wwwvvma" target="_blank" rel="noopener" class="text-brandRed font-semibold hover:underline">@wwwvvma</a> и автоматически обновляются здесь.</p>
           </div>`;
-        if (moreWrap) moreWrap.classList.add('hidden');
         return;
       }
 
-      const visible = showAllNews ? allNewsPosts : allNewsPosts.slice(0, 3);
+      const visible = allNewsPosts.slice(0, 3);
       grid.innerHTML = visible.map((post, idx) => {
         const rawText = post.text || '';
         const isLong = rawText.length > 240;
@@ -1066,14 +1047,6 @@
           </article>`;
       }).join('');
 
-      if (moreWrap && moreBtn) {
-        if (allNewsPosts.length > 3) {
-          moreWrap.classList.remove('hidden');
-          moreBtn.innerText = showAllNews ? 'Свернуть новости' : `Показать все новости (${allNewsPosts.length})`;
-        } else {
-          moreWrap.classList.add('hidden');
-        }
-      }
     }
 
     function expandNewsText(idx, btn) {
@@ -1082,11 +1055,6 @@
       if (!post || !el) return;
       el.innerHTML = formatPostText(post.text || '');
       if (btn) btn.remove();
-    }
-
-    function toggleMoreNews() {
-      showAllNews = !showAllNews;
-      renderNewsCards();
     }
 
     async function loadNewsFeed() {
