@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Открытое письмо о возвращении Триумфальной площади названия «площадь Маяковского» — vvma.ru</title>
+  <meta name="description" content="Открытое культурное обращение в Городскую межведомственную комиссию при Правительстве Москвы о возвращении Триумфальной площади исторического названия «площадь Маяковского». Официальная подача — 19 июля 2027 года." />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#F6F3EC',
+            paperDark: '#ECE6DA',
+            ink: '#151515',
+            inkSoft: '#4A463F',
+            crimson: '#B41F24',
+            crimsonDark: '#8F161A',
+            rule: '#D8D1C4',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['"PT Serif"', 'Georgia', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #F6F3EC;
+      color: #151515;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    .editorial-paper {
+      background: #FFFDF8;
+      box-shadow: 0 1px 3px rgba(21, 21, 21, 0.05), 0 18px 40px -24px rgba(21, 21, 21, 0.14);
+    }
+    .tab-btn[aria-selected="true"] {
+      background-color: #151515;
+      color: #F6F3EC;
+      border-color: #151515;
+    }
+    .notify-tab[aria-selected="true"] {
+      background-color: #B41F24;
+      color: #FFFDF8;
+      border-color: #B41F24;
+    }
+    @media print {
+      header, #hero, #arguments, #join, #regions, #notify, footer, .no-print {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF !important;
+      }
+      #letter {
+        padding: 0 !important;
+      }
+      .editorial-paper {
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-crimson selection:text-white">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 border-b border-rule bg-paper/95 backdrop-blur">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-3.5 sm:px-6">
+      <a href="#hero" class="flex items-center gap-3 group">
+        <span class="flex h-8 w-8 items-center justify-center bg-crimson text-xs font-bold tracking-wider text-white transition-transform group-hover:scale-105" aria-hidden="true">ВМ</span>
+        <div class="leading-tight">
+          <div class="text-xs font-semibold uppercase tracking-[0.14em] text-ink">Площадь Маяковского</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav aria-label="Основная навигация" class="hidden items-center gap-6 text-sm font-medium text-inkSoft md:flex">
+        <a href="#arguments" class="transition-colors hover:text-ink">Аргументы</a>
+        <a href="#letter" class="transition-colors hover:text-ink">Текст письма</a>
+        <a href="#join" class="transition-colors hover:text-ink">Бланк поддержки</a>
+        <a href="#notify" class="border border-crimson bg-crimson px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-crimsonDark">
+          Узнать о голосовании
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu"
+        class="inline-flex items-center justify-center border border-rule bg-white/70 px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-ink md:hidden">
+        Меню
+      </button>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden border-t border-rule bg-paper px-4 py-3 md:hidden">
+      <div class="flex flex-col gap-2.5 text-sm font-medium text-inkSoft">
+        <a href="#arguments" class="mobile-nav-link py-1 hover:text-ink">Аргументы и хронология</a>
+        <a href="#letter" class="mobile-nav-link py-1 hover:text-ink">Текст открытого письма</a>
+        <a href="#join" class="mobile-nav-link py-1 hover:text-ink">Единый бланк поддержки</a>
+        <a href="#notify" class="mobile-nav-link mt-1 inline-block border border-crimson bg-crimson px-3.5 py-2 text-center text-xs font-semibold uppercase tracking-wider text-white">
+          Узнать о старте голосования
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="relative overflow-hidden border-b border-rule">
+      <div class="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
+        <div class="grid items-center gap-10 lg:grid-cols-12">
+          <div class="lg:col-span-8">
+            <div class="mb-5 inline-flex flex-wrap items-center gap-2 border border-rule bg-white/80 px-3 py-1.5 text-xs font-medium text-inkSoft">
+              <span class="inline-block h-2 w-2 rounded-full bg-crimson"></span>
+              <span>Открытое культурное обращение</span>
+              <span class="text-rule">·</span>
+              <span class="font-semibold text-ink">Официальная подача: 19 июля 2027</span>
+            </div>
+
+            <h1 class="font-serif text-3xl font-bold leading-[1.12] tracking-tight text-ink sm:text-5xl">
+              Вернуть Москве <span class="text-crimson">площадь Маяковского</span>
+            </h1>
+
+            <p class="mt-5 max-w-2xl text-base leading-relaxed text-inkSoft sm:text-lg">
+              Культурное сообщество, организации и жители города обращаются в Городскую межведомственную комиссию при Правительстве Москвы с предложением рассмотреть возвращение Триумфальной площади исторического названия XX века — имени Владимира Маяковского, чей памятник и станция метро уже почти семь десятилетий определяют облик этого места.
+            </p>
+
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a href="#letter" class="inline-flex items-center justify-center bg-ink px-5 py-3 text-sm font-semibold text-paper transition-colors hover:bg-crimson">
+                Читать открытое письмо
+              </a>
+              <a href="#join" class="inline-flex items-center justify-center border border-ink px-5 py-3 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-paper">
+                Присоединиться к подписантам
+              </a>
+            </div>
+          </div>
+
+          <!-- Constructivist Geometric Emblem -->
+          <div class="hidden lg:col-span-4 lg:flex lg:justify-end">
+            <div class="relative w-full max-w-[290px] border border-rule bg-[#FFFDF8] p-6">
+              <svg viewBox="0 0 240 240" class="h-auto w-full" role="img" aria-label="Конструктивистская композиция: 1935 — 1992 — 2027, Площадь Маяковского">
+                <rect x="0" y="0" width="240" height="240" fill="#FFFDF8" />
+                <line x1="16" y1="24" x2="224" y2="24" stroke="#151515" stroke-width="2" />
+                <polygon points="24,196 120,44 216,196" fill="none" stroke="#151515" stroke-width="2.5" />
+                <circle cx="120" cy="134" r="46" fill="#B41F24" />
+                <rect x="34" y="128" width="172" height="12" fill="#151515" />
+                <rect x="114" y="46" width="12" height="150" fill="#FFFDF8" />
+                <circle cx="120" cy="134" r="10" fill="#151515" />
+                <line x1="16" y1="216" x2="224" y2="216" stroke="#B41F24" stroke-width="3" />
+              </svg>
+              <div class="mt-4 flex items-center justify-between border-t border-rule pt-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-inkSoft">
+                <span>ЦАО · Тверской</span>
+                <span class="text-crimson">19.07.2027</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Compact 3-Step Roadmap -->
+        <div class="mt-12 grid gap-4 border-t border-rule pt-8 sm:grid-cols-3">
+          <div class="border-l-2 border-crimson pl-4">
+            <div class="text-xs font-semibold uppercase tracking-wider text-crimson">Этап 1 · До 15 июля 2027</div>
+            <div class="mt-1 text-sm font-semibold text-ink">Сбор официальной поддержки</div>
+            <p class="mt-1 text-xs leading-relaxed text-inkSoft">Приём писем поддержки от организаций, депутатов и открытых согласий деятелей культуры.</p>
+          </div>
+          <div class="border-l-2 border-ink pl-4">
+            <div class="text-xs font-semibold uppercase tracking-wider text-ink">Этап 2 · 19 июля 2027</div>
+            <div class="mt-1 text-sm font-semibold text-ink">Подача на mos.ru в день рождения поэта</div>
+            <p class="mt-1 text-xs leading-relaxed text-inkSoft">Направление коллективного ходатайства по ст. 13 Закона № 40-70 в Департамент культурного наследия Москвы.</p>
+          </div>
+          <div class="border-l-2 border-rule pl-4">
+            <div class="text-xs font-semibold uppercase tracking-wider text-inkSoft">Этап 3 · После рассмотрения комиссией</div>
+            <div class="mt-1 text-sm font-semibold text-ink">Голосование на «Активном гражданине»</div>
+            <p class="mt-1 text-xs leading-relaxed text-inkSoft">Общегородское голосование москвичей — все подписавшиеся на уведомления сразу получат ссылку, чтобы поддержать инициативу.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Arguments & Chronology Section -->
+    <section id="arguments" class="border-b border-rule bg-paperDark/45 py-14 sm:py-16">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <div class="max-w-2xl">
+          <div class="text-xs font-semibold uppercase tracking-[0.16em] text-crimson">Основания обращения</div>
+          <h2 class="mt-2 font-serif text-2xl font-bold text-ink sm:text-3xl">Почему это логично, уважительно к истории и удобно для города</h2>
+        </div>
+
+        <!-- Tabs -->
+        <div role="tablist" aria-label="Аргументы обращения" class="mt-7 flex flex-wrap gap-2">
+          <button type="button" role="tab" id="tab-ensemble" aria-selected="true" aria-controls="panel-ensemble"
+            class="tab-btn border border-rule bg-white px-4 py-2 text-xs font-semibold uppercase tracking-wider text-ink transition-colors hover:border-ink">
+            1. Культурный ансамбль
+          </button>
+          <button type="button" role="tab" id="tab-navigation" aria-selected="false" aria-controls="panel-navigation"
+            class="tab-btn border border-rule bg-white px-4 py-2 text-xs font-semibold uppercase tracking-wider text-ink transition-colors hover:border-ink">
+            2. Городская навигация
+          </button>
+          <button type="button" role="tab" id="tab-law" aria-selected="false" aria-controls="panel-law"
+            class="tab-btn border border-rule bg-white px-4 py-2 text-xs font-semibold uppercase tracking-wider text-ink transition-colors hover:border-ink">
+            3. Правовой порядок
+          </button>
+        </div>
+
+        <!-- Tab Panels -->
+        <div class="mt-5 border border-rule bg-[#FFFDF8] p-6 sm:p-8">
+          <div id="panel-ensemble" role="tabpanel" aria-labelledby="tab-ensemble">
+            <h3 class="font-serif text-xl font-bold text-ink">Сложившийся поэтический и театральный центр Москвы</h3>
+            <p class="mt-3 text-sm leading-relaxed text-inkSoft sm:text-base">
+              Мы с глубоким уважением относимся к дореволюционной истории Москвы. Однако на протяжении 57 лет — с 1935 по 1992 год — это пространство жило и вошло в мировую культурную историю именно как <strong>площадь Маяковского</strong>. С 1958 года её композиционным центром служит памятник В. В. Маяковскому работы скульптора А. П. Кибальникова; площадь окружена Концертным залом имени П. И. Чайковского, Театром сатиры и Театром имени Моссовета, а под ней расположена станция метро «Маяковская».
+            </p>
+            <div class="mt-6 grid gap-3 border-t border-rule pt-5 sm:grid-cols-4">
+              <div>
+                <div class="font-serif text-2xl font-bold text-crimson">1935–1992</div>
+                <div class="mt-1 text-xs text-inkSoft">57 лет официального названия «площадь Маяковского»</div>
+              </div>
+              <div>
+                <div class="font-serif text-2xl font-bold text-ink">1958</div>
+                <div class="mt-1 text-xs text-inkSoft">Открытие памятника В. В. Маяковскому в центре площади</div>
+              </div>
+              <div>
+                <div class="font-serif text-2xl font-bold text-ink">Метро</div>
+                <div class="mt-1 text-xs text-inkSoft">Станция «Маяковская» напрямую объединяет топоним и место</div>
+              </div>
+              <div>
+                <div class="font-serif text-2xl font-bold text-ink">Театры</div>
+                <div class="mt-1 text-xs text-inkSoft">Зал Чайковского, Театр сатиры и Театр им. Моссовета</div>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-navigation" role="tabpanel" aria-labelledby="tab-navigation" class="hidden">
+            <h3 class="font-serif text-xl font-bold text-ink">Устранение топонимического диссонанса</h3>
+            <p class="mt-3 text-sm leading-relaxed text-inkSoft sm:text-base">
+              Временные деревянные триумфальные арки возводились на этом месте только в XVIII веке к торжественным въездам и коронациям — последние построили в 1797 году для въезда Павла I и вскоре снесли. Сегодня у горожан и гостей столицы Триумфальные ворота прочно ассоциируются с каменной Триумфальной аркой на Кутузовском проспекте, тогда как при выходе из метро «Маяковская» человек оказывается перед монументом поэта. Возвращение названия «площадь Маяковского» делает городскую навигацию цельной и интуитивно понятной.
+            </p>
+          </div>
+
+          <div id="panel-law" role="tabpanel" aria-labelledby="tab-law" class="hidden">
+            <h3 class="font-serif text-xl font-bold text-ink">Строго в рамках Закона города Москвы № 40-70</h3>
+            <p class="mt-3 text-sm leading-relaxed text-inkSoft sm:text-base">
+              Инициатива реализуется исключительно в правовом поле: в соответствии со ст. 13 Закона города Москвы от 08.10.1997 № 40-70 «О наименовании территориальных единиц, улиц, элементов планировочной структуры и станций метрополитена города Москвы» коллективное ходатайство с картой-схемой, историческим обоснованием и письмами поддержки направляется в Городскую межведомственную комиссию (через Департамент культурного наследия города Москвы). Мы также поддерживаем вынесение вопроса на общегородское голосование в проекте «Активный гражданин», если комиссия сочтёт это целесообразным.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Open Letter Section -->
+    <section id="letter" class="border-b border-rule py-14 sm:py-16">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6">
+        <div class="mb-6 flex flex-wrap items-end justify-between gap-4 no-print">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-[0.16em] text-crimson">Документ</div>
+            <h2 class="mt-1 font-serif text-2xl font-bold text-ink sm:text-3xl">Текст открытого письма</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button id="copyLetterBtn" type="button"
+              class="border border-rule bg-white px-3.5 py-2 text-xs font-semibold uppercase tracking-wider text-ink transition-colors hover:border-ink">
+              Скопировать текст
+            </button>
+            <button id="printLetterBtn" type="button"
+              class="border border-ink bg-ink px-3.5 py-2 text-xs font-semibold uppercase tracking-wider text-paper transition-colors hover:bg-crimson hover:border-crimson">
+              Печать / PDF
+            </button>
+          </div>
+        </div>
+
+        <article id="letterContent" class="editorial-paper border border-rule px-6 py-8 sm:px-12 sm:py-12">
+          <div class="border-b border-rule pb-6 text-right text-xs leading-relaxed text-inkSoft sm:text-sm">
+            <div class="font-semibold text-ink">В Городскую межведомственную комиссию по наименованию</div>
+            <div>территориальных единиц, улиц, станций метрополитена,</div>
+            <div>организаций и других объектов города Москвы</div>
+            <div class="mt-1">через Департамент культурного наследия города Москвы</div>
+          </div>
+
+          <h3 class="mt-8 text-center font-serif text-xl font-bold uppercase tracking-wide text-ink sm:text-2xl">
+            Открытое коллективное обращение
+          </h3>
+          <p class="mt-2 text-center text-sm italic text-inkSoft">
+            о рассмотрении вопроса о возвращении Триумфальной площади исторического названия «площадь Маяковского»
+          </p>
+
+          <div class="mt-8 space-y-5 font-serif text-[15px] leading-[1.78] text-ink sm:text-base">
+            <p>Уважаемые члены Городской межведомственной комиссии!</p>
+
+            <p>
+              В порядке статьи 13 Закона города Москвы от 8 октября 1997 года № 40-70 «О наименовании территориальных единиц, улиц, элементов планировочной структуры и станций метрополитена города Москвы» мы, представители культурного сообщества, организаций и жители столицы, обращаемся к вам с предложением рассмотреть вопрос о возвращении Триумфальной площади (Центральный административный округ, Тверской район) исторически сложившегося названия XX века — <strong>«площадь Маяковского»</strong>.
+            </p>
+
+            <p>
+              Мы с глубоким уважением относимся к многовековой истории Москвы и дореволюционной топонимике города. Вместе с тем городская среда — это живой культурный организм, в котором наряду с XVIII веком равноправное историко-культурное значение имеет и наследие XX столетия. Временные деревянные триумфальные арки возводились на этом месте лишь в XVIII веке (последняя — в 1797 году) и давно утрачены, а у современных москвичей и гостей столицы понятие «Триумфальные ворота» устойчиво связано с Триумфальной аркой на Кутузовском проспекте.
+            </p>
+
+            <p>
+              Напротив, с 1935 по 1992 год — на протяжении пятидесяти семи лет — эта площадь официально носила имя Владимира Владимировича Маяковского. В 1958 году в её центре был установлен монументальный памятник поэту работы скульптора А. П. Кибальникова, ставший точкой притяжения литературной и театральной жизни Москвы. Сегодня визуальную, смысловую и транспортную доминанту пространства образует единый ансамбль: памятник В. В. Маяковскому, станция метро «Маяковская», Концертный зал имени П. И. Чайковского, Театр сатиры и Театр имени Моссовета.
+            </p>
+
+            <p>
+              Возвращение площади имени В. В. Маяковского восстановит единство названия площади, расположенной под ней станции метро и её главного памятника, устранит навигационную путаницу для жителей и туристов и подчеркнёт статус Москвы как столицы великой русской поэзии и авангарда.
+            </p>
+
+            <p>
+              Просим Городскую межведомственную комиссию рассмотреть данное предложение по существу. В случае если комиссия сочтёт целесообразным опереться на широкое мнение москвичей, мы также поддерживаем вынесение данного вопроса на общегородское голосование на платформе «Активный гражданин».
+            </p>
+          </div>
+
+          <div class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-6 text-xs text-inkSoft sm:text-sm">
+            <div>
+              <div class="font-semibold text-ink">Инициатор обращения:</div>
+              <div>Николай Пасечник, автор проекта «Большой день Маяковского» (vvma.ru)</div>
+            </div>
+            <div class="text-right">
+              <div class="font-semibold text-ink">Дата официальной подачи:</div>
+              <div>19 июля 2027 года (день рождения В. В. Маяковского)</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Unified Support Blank Section (For Cultural Figures, Organizations, Deputies) -->
+    <section id="join" class="border-b border-rule bg-paperDark/45 py-14 sm:py-16">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <div class="grid gap-8 lg:grid-cols-12">
+          <div class="lg:col-span-5">
+            <div class="text-xs font-semibold uppercase tracking-[0.16em] text-crimson">Для деятелей культуры, организаций и депутатов</div>
+            <h2 class="mt-2 font-serif text-2xl font-bold text-ink sm:text-3xl">Единый бланк присоединения к обращению</h2>
+            <p class="mt-3 text-sm leading-relaxed text-inkSoft">
+              Чтобы поддержать открытое письмо, заполните короткие поля справа — текст единого бланка сформируется автоматически. Деятелям культуры достаточно отправить этот текст на почту (или опубликовать у себя ВКонтакте и прислать ссылку); организациям и депутатам — перенести текст на свой бланк и направить скан (PDF) до <strong>15 июля 2027 года</strong>.
+            </p>
+
+            <div class="mt-6 border border-rule bg-[#FFFDF8] p-5">
+              <div class="text-xs font-semibold uppercase tracking-wider text-inkSoft">Почта для писем поддержки и СМИ</div>
+              <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
+                <a href="mailto:letter@vvma.ru" class="font-serif text-xl font-bold text-ink hover:text-crimson">letter@vvma.ru</a>
+                <button id="copyEmailBtn" type="button"
+                  class="border border-ink px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-ink transition-colors hover:bg-ink hover:text-paper">
+                  Копировать
+                </button>
+              </div>
+              <p class="mt-2 text-xs text-inkSoft">
+                Все подтверждённые письма поддержки будут включены в итоговое коллективное досье, подаваемое 19 июля 2027 года на mos.ru.
+              </p>
+            </div>
+          </div>
+
+          <!-- Unified Live-Fillable Blank -->
+          <div class="lg:col-span-7">
+            <div class="border border-rule bg-[#FFFDF8] p-6">
+              <div class="grid gap-3 sm:grid-cols-2">
+                <div class="sm:col-span-2">
+                  <label for="signerType" class="block text-[11px] font-semibold uppercase tracking-wider text-inkSoft">Статус подписанта</label>
+                  <select id="signerType" class="mt-1 w-full border border-rule bg-paper px-3 py-2 text-sm text-ink focus:border-ink focus:outline-none">
+                    <option value="person">Деятель культуры / публичное лицо</option>
+                    <option value="org">Организация (театр, музей, фонд, союз)</option>
+                    <option value="deputy">Депутат / общественный представитель</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="signerName" class="block text-[11px] font-semibold uppercase tracking-wider text-inkSoft">ФИО или название организации</label>
+                  <input id="signerName" type="text" placeholder="Например: Иван Петров / Театр..."
+                    class="mt-1 w-full border border-rule bg-paper px-3 py-2 text-sm text-ink placeholder-inkSoft/50 focus:border-ink focus:outline-none" />
+                </div>
+                <div>
+                  <label for="signerRole" class="block text-[11px] font-semibold uppercase tracking-wider text-inkSoft">Должность, звание или город</label>
+                  <input id="signerRole" type="text" placeholder="Режиссёр, Москва"
+                    class="mt-1 w-full border border-rule bg-paper px-3 py-2 text-sm text-ink placeholder-inkSoft/50 focus:border-ink focus:outline-none" />
+                </div>
+                <div class="sm:col-span-2">
+                  <label for="signerComment" class="block text-[11px] font-semibold uppercase tracking-wider text-inkSoft">Короткий комментарий (по желанию)</label>
+                  <input id="signerComment" type="text" placeholder="1–2 предложения о значении площади Маяковского"
+                    class="mt-1 w-full border border-rule bg-paper px-3 py-2 text-sm text-ink placeholder-inkSoft/50 focus:border-ink focus:outline-none" />
+                </div>
+              </div>
+
+              <div class="mt-5 border border-rule bg-paper p-4 sm:p-5">
+                <div class="mb-2 text-[11px] font-semibold uppercase tracking-wider text-crimson">Готовый текст единого бланка</div>
+                <pre id="unifiedBlankPreview" class="whitespace-pre-wrap font-serif text-sm leading-relaxed text-ink"></pre>
+              </div>
+
+              <div class="mt-4 flex flex-wrap items-center justify-end gap-2">
+                <button id="copyUnifiedBlankBtn" type="button"
+                  class="border border-ink bg-ink px-4 py-2 text-xs font-semibold uppercase tracking-wider text-paper transition-colors hover:bg-crimson hover:border-crimson">
+                  Скопировать бланк
+                </button>
+                <a id="mailtoUnifiedBlankBtn" href="mailto:letter@vvma.ru"
+                  class="border border-ink px-4 py-2 text-xs font-semibold uppercase tracking-wider text-ink transition-colors hover:bg-ink hover:text-paper">
+                  Отправить на letter@vvma.ru
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Regional Supporters Section -->
+    <section id="regions" class="border-b border-rule bg-paper py-14 sm:py-16">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <div class="max-w-2xl">
+          <div class="text-xs font-semibold uppercase tracking-[0.16em] text-crimson">Для сторонников из Петербурга и регионов</div>
+          <h2 class="mt-2 font-serif text-2xl font-bold text-ink sm:text-3xl">Вы не из Москвы, но хотите помочь?</h2>
+          <p class="mt-2 text-sm leading-relaxed text-inkSoft">
+            Голосовать в «Активном гражданине» могут только жители Москвы, но Маяковский — поэт всей страны. Есть три реальных способа усилить обращение из любого города:
+          </p>
+        </div>
+
+        <div class="mt-8 grid gap-5 md:grid-cols-3">
+          <!-- Card 1: Pass to a Muscovite -->
+          <div class="flex flex-col justify-between border border-rule bg-[#FFFDF8] p-6">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-crimson">01 · Личная рекомендация</div>
+              <h3 class="mt-2 font-serif text-lg font-bold text-ink">Передайте ссылку 2–3 знакомым в Москве</h3>
+              <p class="mt-2 text-sm leading-relaxed text-inkSoft">
+                Личное сообщение другу или родственнику в Москве работает лучше любой рекламы — именно их голоса понадобятся на этапе голосования.
+              </p>
+            </div>
+            <div class="mt-5 border-t border-rule pt-4">
+              <button id="copyFriendMsgBtn" type="button"
+                class="w-full border border-ink bg-ink px-3.5 py-2.5 text-xs font-semibold uppercase tracking-wider text-paper transition-colors hover:bg-crimson hover:border-crimson">
+                Скопировать текст для друга
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 2: Regional Institutions -->
+          <div class="flex flex-col justify-between border border-rule bg-[#FFFDF8] p-6">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-ink">02 · Институции на местах</div>
+              <h3 class="mt-2 font-serif text-lg font-bold text-ink">Подключите библиотеку, вуз или театр</h3>
+              <p class="mt-2 text-sm leading-relaxed text-inkSoft">
+                Если вы работаете в культурном учреждении или знаете руководство — покажите им наш единый бланк. Письма поддержки из разных городов показывают общероссийский масштаб инициативы.
+              </p>
+            </div>
+            <div class="mt-5 border-t border-rule pt-4">
+              <a href="#join"
+                class="inline-flex w-full items-center justify-center border border-ink px-3.5 py-2.5 text-xs font-semibold uppercase tracking-wider text-ink transition-colors hover:bg-ink hover:text-paper">
+                Перейти к единому бланку
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 3: People's Archive -->
+          <div class="flex flex-col justify-between border border-rule bg-[#FFFDF8] p-6">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-ink">03 · Народный архив</div>
+              <h3 class="mt-2 font-serif text-lg font-bold text-ink">Поделитесь фото или воспоминанием</h3>
+              <p class="mt-2 text-sm leading-relaxed text-inkSoft">
+                Хранятся старые снимки 1960–1980-х или семейная история о встречах «у Маяковского на площади Маяковского»? Лучшие материалы войдут в культурное приложение к обращению.
+              </p>
+            </div>
+            <div class="mt-5 border-t border-rule pt-4">
+              <a href="mailto:letter@vvma.ru?subject=%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9%20%D0%B0%D1%80%D1%85%D0%B8%D0%B2%3A%20%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C%20%D0%9C%D0%B0%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE"
+                class="inline-flex w-full items-center justify-center border border-ink px-3.5 py-2.5 text-xs font-semibold uppercase tracking-wider text-ink transition-colors hover:bg-ink hover:text-paper">
+                Прислать на letter@vvma.ru
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notification Waitlist Section (152-FZ & 38-FZ Compliant) -->
+    <section id="notify" class="bg-ink py-14 text-paper sm:py-16">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6">
+        <div class="text-center">
+          <div class="text-xs font-semibold uppercase tracking-[0.16em] text-crimson">Для жителей Москвы и сторонников инициативы</div>
+          <h2 class="mt-2 font-serif text-2xl font-bold text-white sm:text-3xl">Узнать о старте голосования в «Активном гражданине»</h2>
+          <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-paper/80">
+            Если Правительство Москвы вынесет вопрос на общегородское голосование, мы пришлём вам ровно одно уведомление со ссылкой на карточку голосования. Никакого спама.
+          </p>
+        </div>
+
+        <!-- Channel Switcher -->
+        <div class="mt-7 flex justify-center gap-2" role="tablist" aria-label="Способ уведомления">
+          <button type="button" role="tab" id="notify-tab-email" aria-selected="true" aria-controls="notify-panel-email"
+            class="notify-tab border border-white/25 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:border-white">
+            Уведомить по Email
+          </button>
+          <button type="button" role="tab" id="notify-tab-vk" aria-selected="false" aria-controls="notify-panel-vk"
+            class="notify-tab border border-white/25 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:border-white">
+            Уведомить ВКонтакте
+          </button>
+        </div>
+
+        <!-- Email Panel -->
+        <div id="notify-panel-email" role="tabpanel" aria-labelledby="notify-tab-email" class="mx-auto mt-6 max-w-xl border border-white/15 bg-white/5 p-6 sm:p-8">
+          <form id="notifyForm" novalidate class="space-y-4">
+            <div>
+              <label for="subscriberEmail" class="block text-xs font-semibold uppercase tracking-wider text-paper/90">Ваш Email</label>
+              <input id="subscriberEmail" name="email" type="email" required placeholder="name@example.ru"
+                class="mt-1.5 w-full border border-white/25 bg-ink px-4 py-3 text-sm text-white placeholder-white/40 focus:border-crimson focus:outline-none" />
+              <p id="emailError" class="mt-1.5 hidden text-xs text-red-400">Пожалуйста, введите корректный адрес электронной почты.</p>
+            </div>
+
+            <label class="flex cursor-pointer items-start gap-3 text-xs text-paper/85">
+              <input id="isMoscow" type="checkbox" class="mt-0.5 h-4 w-4 accent-crimson" />
+              <span>Я житель Москвы (имею право голосовать в проекте «Активный гражданин»)</span>
+            </label>
+
+            <div class="space-y-3 border-t border-white/15 pt-4">
+              <label class="flex cursor-pointer items-start gap-3 text-xs leading-relaxed text-paper/85">
+                <input id="consentPd" type="checkbox" required class="mt-0.5 h-4 w-4 accent-crimson" />
+                <span>
+                  Даю согласие на обработку персональных данных (email) оператором ИП Пасечник Н. В. в соответствии с
+                  <button type="button" id="openPolicyBtn" class="underline decoration-crimson underline-offset-2 hover:text-white">Политикой обработки ПДн (152-ФЗ)</button>.
+                </span>
+              </label>
+
+              <label class="flex cursor-pointer items-start gap-3 text-xs leading-relaxed text-paper/85">
+                <input id="consentNews" type="checkbox" required class="mt-0.5 h-4 w-4 accent-crimson" />
+                <span>
+                  Согласен(на) получить однократное информационное уведомление о старте голосования в «Активном гражданине» (38-ФЗ, отписка в 1 клик).
+                </span>
+              </label>
+              <p id="consentError" class="hidden text-xs text-red-400">Для подписки необходимо отметить оба обязательных согласия (152-ФЗ и 38-ФЗ).</p>
+            </div>
+
+            <button type="submit"
+              class="w-full bg-crimson px-5 py-3 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-crimsonDark">
+              Подписаться на уведомление
+            </button>
+          </form>
+
+          <!-- Success State -->
+          <div id="notifySuccess" class="hidden text-center">
+            <div class="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-crimson text-lg font-bold text-white">✓</div>
+            <h3 class="mt-3 font-serif text-xl font-bold text-white">Заявка на уведомление принята</h3>
+            <p id="notifySuccessText" class="mt-2 text-sm text-paper/80"></p>
+            <p class="mt-3 text-xs text-paper/55">
+              Режим предпросмотра: при публикации на vvma.ru подключите эту форму к российскому сервису рассылок (Unisender / DashaMail / Sendsay) с подтверждением email (double opt-in).
+            </p>
+            <button id="resetNotifyBtn" type="button" class="mt-5 border border-white/30 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-white hover:border-white">
+              Указать другой адрес
+            </button>
+          </div>
+        </div>
+
+        <!-- VK Panel -->
+        <div id="notify-panel-vk" role="tabpanel" aria-labelledby="notify-tab-vk" class="mx-auto mt-6 hidden max-w-xl border border-white/15 bg-white/5 p-6 text-center sm:p-8">
+          <div class="text-xs font-semibold uppercase tracking-wider text-crimson">Push-уведомление в телефон</div>
+          <h3 class="mt-2 font-serif text-xl font-bold text-white">Рассылка сообщества ВКонтакте</h3>
+          <p class="mt-2 text-sm leading-relaxed text-paper/80">
+            Нажмите кнопку ниже и разрешите сообщения от сообщества проекта «Большой день Маяковского» ВКонтакте. Мы пришлём вам одно уведомление, когда откроется голосование в «Активном гражданине» — без сбора email и телефонов.
+          </p>
+          <a href="https://vk.ru/app5898182_-211201824#s=4143989" target="_blank" rel="noopener noreferrer"
+            class="mt-5 inline-flex items-center justify-center bg-crimson px-6 py-3 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-crimsonDark">
+            Получить уведомление ВКонтакте
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-rule bg-paper py-8 text-xs text-inkSoft">
+    <div class="mx-auto flex max-w-5xl flex-col items-start justify-between gap-4 px-4 sm:flex-row sm:items-center sm:px-6">
+      <div>
+        <div class="font-semibold text-ink">Открытое письмо «Площадь Маяковского» · vvma.ru</div>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <button type="button" id="footerPolicyBtn" class="underline underline-offset-2 hover:text-ink">Политика обработки ПДн (152-ФЗ)</button>
+        <a href="mailto:letter@vvma.ru" class="hover:text-ink">letter@vvma.ru</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Privacy Policy Modal (152-FZ) -->
+  <div id="policyModal" role="dialog" aria-modal="true" aria-labelledby="policyModalTitle"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/70 p-4 backdrop-blur-sm">
+    <div class="max-h-[85vh] w-full max-w-2xl overflow-y-auto border border-rule bg-[#FFFDF8] p-6 sm:p-8">
+      <div class="flex items-start justify-between gap-4 border-b border-rule pb-4">
+        <h3 id="policyModalTitle" class="font-serif text-xl font-bold text-ink">Политика обработки персональных данных</h3>
+        <button id="closePolicyBtn" type="button" aria-label="Закрыть окно"
+          class="border border-rule px-2.5 py-1 text-xs font-semibold text-ink hover:border-ink">✕</button>
+      </div>
+      <div class="mt-4 space-y-3 text-xs leading-relaxed text-inkSoft sm:text-sm">
+        <p><strong class="text-ink">1. Оператор персональных данных:</strong> Индивидуальный предприниматель Пасечник Николай Викторович (проект «Большой день Маяковского», сайт vvma.ru).</p>
+        <p><strong class="text-ink">2. Состав данных:</strong> адрес электронной почты (email) и добровольная отметка о проживании в г. Москве, предоставляемые пользователем при подписке на уведомление о ходе культурной инициативы.</p>
+        <p><strong class="text-ink">3. Цель обработки:</strong> направление однократного информационного уведомления о старте общегородского голосования в проекте «Активный гражданин».</p>
+        <p><strong class="text-ink">4. Хранение и защита:</strong> хранение и обработка персональных данных осуществляются с использованием баз данных, находящихся на территории Российской Федерации, в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных». Данные не передаются третьим лицам, за исключением уполномоченного российского сервиса рассылок.</p>
+        <p><strong class="text-ink">5. Отзыв согласия:</strong> пользователь вправе в любой момент отписаться по ссылке в любом письме либо направить запрос на удаление данных на адрес <strong class="text-ink">letter@vvma.ru</strong>.</p>
+      </div>
+      <div class="mt-6 flex justify-end border-t border-rule pt-4">
+        <button id="closePolicyBottomBtn" type="button" class="bg-ink px-4 py-2 text-xs font-semibold uppercase tracking-wider text-paper hover:bg-crimson">
+          Понятно
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite"
+    class="pointer-events-none fixed bottom-5 right-5 z-50 translate-y-4 bg-ink px-4 py-3 text-xs font-semibold text-paper opacity-0 shadow-lg transition-all duration-200">
+    Скопировано в буфер обмена
+  </div>
+
+  <script>
+    (function () {
+      // Toast helper
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(message) {
+        toastEl.textContent = message;
+        toastEl.classList.remove('opacity-0', 'translate-y-4');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+          toastEl.classList.add('opacity-0', 'translate-y-4');
+        }, 2600);
+      }
+
+      // Copy helper with execCommand fallback
+      function copyText(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(
+            () => showToast(successMsg),
+            () => fallbackCopy(text, successMsg)
+          );
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg);
+        } catch (e) {
+          showToast('Не удалось скопировать — выделите текст вручную');
+        }
+        document.body.removeChild(ta);
+      }
+
+      // Mobile menu toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Generic tab controller
+      function initTabs(tabIds) {
+        const tabs = tabIds.map((id) => document.getElementById(id));
+        tabs.forEach((tab) => {
+          tab.addEventListener('click', () => {
+            tabs.forEach((t) => {
+              const selected = t === tab;
+              t.setAttribute('aria-selected', String(selected));
+              const panel = document.getElementById(t.getAttribute('aria-controls'));
+              if (panel) panel.classList.toggle('hidden', !selected);
+            });
+          });
+        });
+      }
+
+      initTabs(['tab-ensemble', 'tab-navigation', 'tab-law']);
+      initTabs(['notify-tab-email', 'notify-tab-vk']);
+
+      // Unified live-fillable support blank
+      const signerType = document.getElementById('signerType');
+      const signerName = document.getElementById('signerName');
+      const signerRole = document.getElementById('signerRole');
+      const signerComment = document.getElementById('signerComment');
+      const unifiedBlankPreview = document.getElementById('unifiedBlankPreview');
+      const mailtoUnifiedBlankBtn = document.getElementById('mailtoUnifiedBlankBtn');
+
+      function renderUnifiedBlank() {
+        const type = signerType.value;
+        const name = signerName.value.trim() || (type === 'org' ? '[Полное наименование организации]' : '[Имя Фамилия]');
+        const role = signerRole.value.trim() || (type === 'org' ? '[Руководитель / город]' : type === 'deputy' ? '[Статус депутата / округ]' : '[Род деятельности / звание / город]');
+        const comment = signerComment.value.trim();
+        const subjectLine = type === 'org'
+          ? name + ' выражает поддержку открытому коллективному обращению'
+          : name + ' (' + role + ') поддерживает открытое коллективное обращение';
+
+        let text =
+          'В Городскую межведомственную комиссию по наименованию территориальных единиц, улиц, станций метрополитена, организаций и других объектов города Москвы\n\n' +
+          'БЛАНК ПОДДЕРЖКИ ОТКРЫТОГО ОБРАЩЕНИЯ\n\n' +
+          subjectLine + ' о рассмотрении вопроса о возвращении Триумфальной площади (ЦАО, Тверской район) исторического названия «площадь Маяковского» в соответствии со ст. 13 Закона города Москвы от 08.10.1997 № 40-70, а также поддерживает вынесение вопроса на общегородское голосование в проекте «Активный гражданин».\n';
+
+        if (comment) {
+          text += '\nКомментарий: «' + comment + '»\n';
+        }
+
+        text += '\nПодтверждаю согласие на указание данного имени / наименования в итоговом коллективном обращении 19 июля 2027 года.\n\n' +
+          'Подписант: ' + name + '\n' +
+          'Статус / реквизиты: ' + role;
+
+        unifiedBlankPreview.textContent = text;
+        const mailSubject = encodeURIComponent('Поддержка открытого письма: Площадь Маяковского');
+        const mailBody = encodeURIComponent(text);
+        mailtoUnifiedBlankBtn.setAttribute('href', 'mailto:letter@vvma.ru?subject=' + mailSubject + '&body=' + mailBody);
+      }
+
+      [signerType, signerName, signerRole, signerComment].forEach((el) => {
+        el.addEventListener('input', renderUnifiedBlank);
+        el.addEventListener('change', renderUnifiedBlank);
+      });
+      renderUnifiedBlank();
+
+      document.getElementById('copyUnifiedBlankBtn').addEventListener('click', () => {
+        copyText(unifiedBlankPreview.textContent.trim(), 'Единый бланк поддержки скопирован');
+      });
+
+      // Copy letter text
+      document.getElementById('copyLetterBtn').addEventListener('click', () => {
+        const text = document.getElementById('letterContent').innerText.trim();
+        copyText(text, 'Текст открытого письма скопирован');
+      });
+
+      // Print / Save PDF
+      document.getElementById('printLetterBtn').addEventListener('click', () => {
+        window.print();
+      });
+
+      // Copy email
+      document.getElementById('copyEmailBtn').addEventListener('click', () => {
+        copyText('letter@vvma.ru', 'Почта letter@vvma.ru скопирована');
+      });
+
+
+
+      // Notify Email Form
+      const notifyForm = document.getElementById('notifyForm');
+      const emailInput = document.getElementById('subscriberEmail');
+      const isMoscowInput = document.getElementById('isMoscow');
+      const consentPdInput = document.getElementById('consentPd');
+      const consentNewsInput = document.getElementById('consentNews');
+      const emailError = document.getElementById('emailError');
+      const consentError = document.getElementById('consentError');
+      const notifySuccess = document.getElementById('notifySuccess');
+      const notifySuccessText = document.getElementById('notifySuccessText');
+
+      notifyForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = emailInput.value.trim();
+        const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        const consentsValid = consentPdInput.checked && consentNewsInput.checked;
+
+        emailError.classList.toggle('hidden', emailValid);
+        consentError.classList.toggle('hidden', consentsValid);
+
+        if (!emailValid || !consentsValid) return;
+
+        const moscowTag = isMoscowInput.checked ? ' (отмечено: житель Москвы)' : '';
+        notifySuccessText.textContent = 'Адрес ' + email + moscowTag + ' добавлен в список уведомлений о старте голосования в «Активном гражданине».';
+        notifyForm.classList.add('hidden');
+        notifySuccess.classList.remove('hidden');
+        showToast('Подписка оформлена');
+      });
+
+      document.getElementById('resetNotifyBtn').addEventListener('click', () => {
+        notifyForm.reset();
+        notifySuccess.classList.add('hidden');
+        notifyForm.classList.remove('hidden');
+      });
+
+      // Copy message for a friend in Moscow
+      document.getElementById('copyFriendMsgBtn').addEventListener('click', () => {
+        const msg = 'Привет! Я сам не из Москвы, голосовать в «Активном гражданине» не смогу — но поддерживаю открытое письмо за возвращение Триумфальной площади названия «площадь Маяковского» (подача 19 июля 2027). Если тебе близка идея, подпишись на однократное уведомление о старте голосования: https://vvma.ru/';
+        copyText(msg, 'Текст сообщения для друга в Москве скопирован');
+      });
+
+      // Privacy Policy Modal
+      const policyModal = document.getElementById('policyModal');
+      function openPolicy() {
+        policyModal.classList.remove('hidden');
+        policyModal.classList.add('flex');
+      }
+      function closePolicy() {
+        policyModal.classList.add('hidden');
+        policyModal.classList.remove('flex');
+      }
+      document.getElementById('openPolicyBtn').addEventListener('click', openPolicy);
+      document.getElementById('footerPolicyBtn').addEventListener('click', openPolicy);
+      document.getElementById('closePolicyBtn').addEventListener('click', closePolicy);
+      document.getElementById('closePolicyBottomBtn').addEventListener('click', closePolicy);
+      policyModal.addEventListener('click', (e) => {
+        if (e.target === policyModal) closePolicy();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !policyModal.classList.contains('hidden')) closePolicy();
+      });
+    })();
+  </script>
+</body>
+</html>
