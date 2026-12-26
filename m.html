@@ -67,8 +67,31 @@
       }
     }
   </style>
+  <!-- DashaMail Widget Tracker -->
+  <script type="text/javascript">
+    dashamail = window.dashamail || function() { dashamail.queue.push(arguments); };
+    dashamail.queue = dashamail.queue || [];
+    dashamail('create');
+  </script>
+  <script src="https://directcrm.dashamail.com/scripts/v2/tracker.js" async></script>
+
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(113768228, "init", {
+      clickmap:true,
+      trackLinks:true,
+      accurateTrackBounce:true,
+      webvisor:true
+    });
+  </script>
 </head>
 <body class="antialiased selection:bg-crimson selection:text-white">
+  <noscript><div><img src="https://mc.yandex.ru/watch/113768228" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 
   <!-- Sticky Header -->
   <header class="sticky top-0 z-40 border-b border-rule bg-paper/95 backdrop-blur">
@@ -141,19 +164,16 @@
             </div>
           </div>
 
-          <!-- Constructivist Geometric Emblem -->
+          <!-- Monument Logo Card -->
           <div class="hidden lg:col-span-4 lg:flex lg:justify-end">
-            <div class="relative w-full max-w-[290px] border border-rule bg-[#FFFDF8] p-6">
-              <svg viewBox="0 0 240 240" class="h-auto w-full" role="img" aria-label="Конструктивистская композиция: 1935 — 1992 — 2027, Площадь Маяковского">
-                <rect x="0" y="0" width="240" height="240" fill="#FFFDF8" />
-                <line x1="16" y1="24" x2="224" y2="24" stroke="#151515" stroke-width="2" />
-                <polygon points="24,196 120,44 216,196" fill="none" stroke="#151515" stroke-width="2.5" />
-                <circle cx="120" cy="134" r="46" fill="#B41F24" />
-                <rect x="34" y="128" width="172" height="12" fill="#151515" />
-                <rect x="114" y="46" width="12" height="150" fill="#FFFDF8" />
-                <circle cx="120" cy="134" r="10" fill="#151515" />
-                <line x1="16" y1="216" x2="224" y2="216" stroke="#B41F24" stroke-width="3" />
-              </svg>
+            <div class="relative w-full max-w-[290px] border border-rule bg-[#FFFDF8] p-5">
+              <div class="flex items-center justify-center px-2 pt-1">
+                <img
+                  src="mayakovsky-logo.png"
+                  alt="Памятник В. В. Маяковскому"
+                  class="h-auto max-h-[280px] w-full object-contain"
+                />
+              </div>
               <div class="mt-4 flex items-center justify-between border-t border-rule pt-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-inkSoft">
                 <span>ЦАО · Тверской</span>
                 <span class="text-crimson">19.07.2027</span>
@@ -489,57 +509,13 @@
           </button>
         </div>
 
-        <!-- Email Panel -->
+        <!-- Email Panel (DashaMail Embedded Widget) -->
         <div id="notify-panel-email" role="tabpanel" aria-labelledby="notify-tab-email" class="mx-auto mt-6 max-w-xl border border-white/15 bg-white/5 p-6 sm:p-8">
-          <form id="notifyForm" novalidate class="space-y-4">
-            <div>
-              <label for="subscriberEmail" class="block text-xs font-semibold uppercase tracking-wider text-paper/90">Ваш Email</label>
-              <input id="subscriberEmail" name="email" type="email" required placeholder="name@example.ru"
-                class="mt-1.5 w-full border border-white/25 bg-ink px-4 py-3 text-sm text-white placeholder-white/40 focus:border-crimson focus:outline-none" />
-              <p id="emailError" class="mt-1.5 hidden text-xs text-red-400">Пожалуйста, введите корректный адрес электронной почты.</p>
-            </div>
-
-            <label class="flex cursor-pointer items-start gap-3 text-xs text-paper/85">
-              <input id="isMoscow" type="checkbox" class="mt-0.5 h-4 w-4 accent-crimson" />
-              <span>Я житель Москвы (имею право голосовать в проекте «Активный гражданин»)</span>
-            </label>
-
-            <div class="space-y-3 border-t border-white/15 pt-4">
-              <label class="flex cursor-pointer items-start gap-3 text-xs leading-relaxed text-paper/85">
-                <input id="consentPd" type="checkbox" required class="mt-0.5 h-4 w-4 accent-crimson" />
-                <span>
-                  Даю согласие на обработку персональных данных (email) оператором ИП Пасечник Н. В. в соответствии с
-                  <button type="button" id="openPolicyBtn" class="underline decoration-crimson underline-offset-2 hover:text-white">Политикой обработки ПДн (152-ФЗ)</button>.
-                </span>
-              </label>
-
-              <label class="flex cursor-pointer items-start gap-3 text-xs leading-relaxed text-paper/85">
-                <input id="consentNews" type="checkbox" required class="mt-0.5 h-4 w-4 accent-crimson" />
-                <span>
-                  Согласен(на) получить однократное информационное уведомление о старте голосования в «Активном гражданине» (38-ФЗ, отписка в 1 клик).
-                </span>
-              </label>
-              <p id="consentError" class="hidden text-xs text-red-400">Для подписки необходимо отметить оба обязательных согласия (152-ФЗ и 38-ФЗ).</p>
-            </div>
-
-            <button type="submit"
-              class="w-full bg-crimson px-5 py-3 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-crimsonDark">
-              Подписаться на уведомление
-            </button>
-          </form>
-
-          <!-- Success State -->
-          <div id="notifySuccess" class="hidden text-center">
-            <div class="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-crimson text-lg font-bold text-white">✓</div>
-            <h3 class="mt-3 font-serif text-xl font-bold text-white">Заявка на уведомление принята</h3>
-            <p id="notifySuccessText" class="mt-2 text-sm text-paper/80"></p>
-            <p class="mt-3 text-xs text-paper/55">
-              Режим предпросмотра: при публикации на vvma.ru подключите эту форму к российскому сервису рассылок (Unisender / DashaMail / Sendsay) с подтверждением email (double opt-in).
-            </p>
-            <button id="resetNotifyBtn" type="button" class="mt-5 border border-white/30 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-white hover:border-white">
-              Указать другой адрес
-            </button>
-          </div>
+          <div id="dashamail-form" class="flex min-h-[220px] items-center justify-center"></div>
+          <p class="mt-4 text-center text-xs leading-relaxed text-paper/65">
+            После ввода адреса на почту придёт письмо для подтверждения подписки (Double Opt-In). Хранение данных на серверах в РФ (DashaMail) —
+            <button type="button" id="openPolicyBtn" class="underline decoration-crimson underline-offset-2 hover:text-white">Политика обработки ПДн (152-ФЗ)</button>.
+          </p>
         </div>
 
         <!-- VK Panel -->
@@ -582,9 +558,9 @@
       </div>
       <div class="mt-4 space-y-3 text-xs leading-relaxed text-inkSoft sm:text-sm">
         <p><strong class="text-ink">1. Оператор персональных данных:</strong> Индивидуальный предприниматель Пасечник Николай Викторович (проект «Большой день Маяковского», сайт vvma.ru).</p>
-        <p><strong class="text-ink">2. Состав данных:</strong> адрес электронной почты (email) и добровольная отметка о проживании в г. Москве, предоставляемые пользователем при подписке на уведомление о ходе культурной инициативы.</p>
+        <p><strong class="text-ink">2. Состав данных:</strong> адрес электронной почты (email), предоставляемый пользователем при подписке на уведомление о ходе культурной инициативы.</p>
         <p><strong class="text-ink">3. Цель обработки:</strong> направление однократного информационного уведомления о старте общегородского голосования в проекте «Активный гражданин».</p>
-        <p><strong class="text-ink">4. Хранение и защита:</strong> хранение и обработка персональных данных осуществляются с использованием баз данных, находящихся на территории Российской Федерации, в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных». Данные не передаются третьим лицам, за исключением уполномоченного российского сервиса рассылок.</p>
+        <p><strong class="text-ink">4. Хранение и защита:</strong> хранение и обработка персональных данных осуществляются с использованием баз данных, находящихся на территории Российской Федерации, в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных». Данные не передаются третьим лицам, за исключением уполномоченного российского сервиса рассылок DashaMail (ООО «ДашаМейл»).</p>
         <p><strong class="text-ink">5. Отзыв согласия:</strong> пользователь вправе в любой момент отписаться по ссылке в любом письме либо направить запрос на удаление данных на адрес <strong class="text-ink">letter@vvma.ru</strong>.</p>
       </div>
       <div class="mt-6 flex justify-end border-t border-rule pt-4">
@@ -741,46 +717,9 @@
         copyText('letter@vvma.ru', 'Почта letter@vvma.ru скопирована');
       });
 
-
-
-      // Notify Email Form
-      const notifyForm = document.getElementById('notifyForm');
-      const emailInput = document.getElementById('subscriberEmail');
-      const isMoscowInput = document.getElementById('isMoscow');
-      const consentPdInput = document.getElementById('consentPd');
-      const consentNewsInput = document.getElementById('consentNews');
-      const emailError = document.getElementById('emailError');
-      const consentError = document.getElementById('consentError');
-      const notifySuccess = document.getElementById('notifySuccess');
-      const notifySuccessText = document.getElementById('notifySuccessText');
-
-      notifyForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const email = emailInput.value.trim();
-        const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-        const consentsValid = consentPdInput.checked && consentNewsInput.checked;
-
-        emailError.classList.toggle('hidden', emailValid);
-        consentError.classList.toggle('hidden', consentsValid);
-
-        if (!emailValid || !consentsValid) return;
-
-        const moscowTag = isMoscowInput.checked ? ' (отмечено: житель Москвы)' : '';
-        notifySuccessText.textContent = 'Адрес ' + email + moscowTag + ' добавлен в список уведомлений о старте голосования в «Активном гражданине».';
-        notifyForm.classList.add('hidden');
-        notifySuccess.classList.remove('hidden');
-        showToast('Подписка оформлена');
-      });
-
-      document.getElementById('resetNotifyBtn').addEventListener('click', () => {
-        notifyForm.reset();
-        notifySuccess.classList.add('hidden');
-        notifyForm.classList.remove('hidden');
-      });
-
       // Copy message for a friend in Moscow
       document.getElementById('copyFriendMsgBtn').addEventListener('click', () => {
-        const msg = 'Привет! Я сам не из Москвы, голосовать в «Активном гражданине» не смогу — но поддерживаю открытое письмо за возвращение Триумфальной площади названия «площадь Маяковского» (подача 19 июля 2027). Если тебе близка идея, подпишись на однократное уведомление о старте голосования: https://vvma.ru/';
+        const msg = 'Привет! Я сам не из Москвы, голосовать в «Активном гражданине» не смогу — но поддерживаю открытое письмо за возвращение Триумфальной площади названия «площадь Маяковского» (подача 19 июля 2027). Если тебе близка идея, подпишись на однократное уведомление о старте голосования: https://vvma.ru/m';
         copyText(msg, 'Текст сообщения для друга в Москве скопирован');
       });
 
