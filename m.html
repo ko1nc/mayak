@@ -154,12 +154,24 @@
               Культурное сообщество, организации и жители города обращаются в Городскую межведомственную комиссию при Правительстве Москвы с предложением рассмотреть присвоение Триумфальной площади (ЦАО, Тверской район) наименования «площадь Маяковского», которое она носила с 1935 по 1992 год и которое органически связано с памятником В. В. Маяковскому (1958) и станцией метро «Маяковская» (1938), формирующими облик и идентичность этого места.
             </p>
 
-            <div class="mt-8 flex flex-wrap items-center gap-3">
-              <a href="#letter" class="inline-flex items-center justify-center bg-ink px-5 py-3 text-sm font-semibold text-paper transition-colors hover:bg-crimson">
-                Читать открытое письмо
+            <!-- 3-Audience Navigation Segments -->
+            <div class="mt-7 grid gap-2.5 sm:grid-cols-3">
+              <a href="#notify" class="group flex flex-col justify-between border border-crimson bg-crimson p-3.5 text-white transition-colors hover:bg-crimsonDark">
+                <div class="text-[11px] font-semibold uppercase tracking-wider text-white/80">Я москвич</div>
+                <div class="mt-1 text-sm font-semibold leading-snug">Что я могу сделать →</div>
               </a>
-              <a href="#join" class="inline-flex items-center justify-center border border-ink px-5 py-3 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-paper">
-                Присоединиться к подписантам
+              <a href="#join" class="group flex flex-col justify-between border border-ink bg-ink p-3.5 text-paper transition-colors hover:bg-crimson hover:border-crimson">
+                <div class="text-[11px] font-semibold uppercase tracking-wider text-paper/75">Организация / деятель / депутат</div>
+                <div class="mt-1 text-sm font-semibold leading-snug">Дать письмо поддержки →</div>
+              </a>
+              <a href="#regions" class="group flex flex-col justify-between border border-ink bg-[#FFFDF8] p-3.5 text-ink transition-colors hover:bg-ink hover:text-paper">
+                <div class="text-[11px] font-semibold uppercase tracking-wider text-inkSoft group-hover:text-paper/75">Я не из Москвы</div>
+                <div class="mt-1 text-sm font-semibold leading-snug">Помочь оглаской / материалами →</div>
+              </a>
+            </div>
+            <div class="mt-4">
+              <a href="#letter" class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-inkSoft underline decoration-rule underline-offset-4 transition-colors hover:text-ink hover:decoration-ink">
+                Читать полный текст открытого письма ↓
               </a>
             </div>
           </div>
@@ -330,11 +342,11 @@
             </p>
           </div>
 
-          <div class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-6 text-xs text-inkSoft sm:text-sm">
+          <div class="mt-10 flex flex-wrap items-start justify-between gap-4 border-t border-rule pt-6 text-xs text-inkSoft sm:text-sm">
             <div>
               <div class="font-semibold text-ink">Заявитель ходатайства (житель г. Москвы) и инициатор обращения:</div>
               <div>Николай Викторович Пасечник — при поддержке подписантов обращения</div>
-              <div class="mt-0.5 text-[11px] text-inkSoft/80">Почтовый адрес и контактный телефон заявителя (по ст. 13 Закона № 40-70) указываются в официальном комплекте документов при регистрации.</div>
+              <div class="mt-1 text-xs text-inkSoft">Адрес: г. Москва, Волгоградский проспект, д. 150, корп. 2, кв. 6 · Тел.: +7 (995) 005-68-20</div>
             </div>
             <div class="text-right">
               <div class="font-semibold text-ink">Дата официальной регистрации:</div>
@@ -345,16 +357,51 @@
 
         <!-- Mandatory Attachments Block per Art. 13 -->
         <div class="mt-6 border border-rule bg-[#FFFDF8] p-6 no-print">
-          <div class="text-xs font-semibold uppercase tracking-[0.14em] text-crimson">Приложения к официальному ходатайству (ст. 13 Закона № 40-70)</div>
+          <div class="text-xs font-semibold uppercase tracking-[0.14em] text-crimson">Официальный пакет ходатайства (ст. 13 Закона № 40-70): что входит</div>
           <p class="mt-1.5 text-xs leading-relaxed text-inkSoft">
-            На сайте публикуется открытый текст обращения. Для юридической силы 19 июля 2027 года на официальную регистрацию с получением входящего номера подаётся полный комплект документов:
+            Это не онлайн-петиция, а юридическая процедура. 19 июля 2027 года в Городскую межведомственную комиссию при Правительстве Москвы и/или Префектуру ЦАО на официальную регистрацию с получением входящего номера подаётся полный комплект документов:
           </p>
           <ul class="mt-3 grid gap-2.5 text-xs leading-relaxed text-ink sm:grid-cols-2">
-            <li class="border-l-2 border-ink pl-3"><strong>Карта-схема площади</strong> — точное обозначение расположения и границ Триумфальной площади (ЦАО, Тверской район).</li>
-            <li class="border-l-2 border-ink pl-3"><strong>Описание местоположения и застройки</strong> — параметры площади и прилегающего ансамбля (КЗ им. Чайковского, Театр сатиры, Театр им. Моссовета, выходы м. «Маяковская»).</li>
-            <li class="border-l-2 border-ink pl-3"><strong>Биографическая и историческая справка</strong> — сведения о В. В. Маяковском и хронология топонимов площади (XVIII–XX вв.).</li>
-            <li class="border-l-2 border-crimson pl-3"><strong>Реестр писем поддержки и реквизиты заявителя</strong> — подтверждённые бланки организаций и деятелей культуры, а также ФИО, московский почтовый адрес и телефон заявителя.</li>
+            <li class="border-l-2 border-ink pl-3"><strong>1. Карта-схема площади</strong> — точное обозначение расположения и границ Триумфальной площади (ЦАО, Тверской район).</li>
+            <li class="border-l-2 border-ink pl-3"><strong>2. Местоположение и характер застройки</strong> — параметры площади и прилегающего ансамбля (КЗ им. Чайковского, Театр сатиры, Театр им. Моссовета, выходы м. «Маяковская»).</li>
+            <li class="border-l-2 border-ink pl-3"><strong>3. Историческое обоснование и биография</strong> — хронология топонимов площади и краткая биографическая справка В. В. Маяковского.</li>
+            <li class="border-l-2 border-crimson pl-3"><strong>4. Письма поддержки и данные заявителя</strong> — подтверждённые бланки организаций и деятелей культуры, а также реквизиты заявителя — жителя г. Москвы (ФИО, почтовый адрес и телефон).</li>
           </ul>
+        </div>
+
+        <!-- Short Legal FAQ -->
+        <div class="mt-5 space-y-2.5 no-print">
+          <div class="text-xs font-semibold uppercase tracking-[0.14em] text-inkSoft">Правовая рамка · Короткий FAQ</div>
+
+          <details class="group border border-rule bg-[#FFFDF8] p-4">
+            <summary class="flex cursor-pointer list-none items-center justify-between text-sm font-semibold text-ink">
+              <span>Почему это подпадает под ст. 15 как восстановление исторического названия?</span>
+              <span class="ml-3 text-xs text-crimson transition-transform group-open:rotate-45">+</span>
+            </summary>
+            <p class="mt-2.5 text-xs leading-relaxed text-inkSoft sm:text-sm">
+              Статья 15 Закона г. Москвы № 40-70 допускает переименование в исключительных случаях, в том числе для восстановления исторически сложившихся наименований, имеющих особую историко-культурную ценность, установленную по результатам экспертизы. Площадь официально носила имя Маяковского 57 лет (1935–1992), а нынешнее название «Триумфальная» (1992) — сокращённая стилизация (до 1935 года она называлась «площадь Старых Триумфальных ворот»). Поэтому мы просим Комиссию провести историко-культурную экспертизу и признать восстановление названия исключительным случаем.
+            </p>
+          </details>
+
+          <details class="group border border-rule bg-[#FFFDF8] p-4">
+            <summary class="flex cursor-pointer list-none items-center justify-between text-sm font-semibold text-ink">
+              <span>А как же норма закона о том, что имена известных людей дают только новым улицам?</span>
+              <span class="ml-3 text-xs text-crimson transition-transform group-open:rotate-45">+</span>
+            </summary>
+            <p class="mt-2.5 text-xs leading-relaxed text-inkSoft sm:text-sm">
+              Закон № 40-70 действительно содержит ограничение на первичное присвоение личных имён существующим улицам, но прямо предусматривает два правовых механизма: восстановление исторически сложившегося названия по ст. 15 и исключение по рекомендации Президента РФ и/или Мэра Москвы. В тексте ходатайства учтены оба пути.
+            </p>
+          </details>
+
+          <details class="group border border-rule bg-[#FFFDF8] p-4">
+            <summary class="flex cursor-pointer list-none items-center justify-between text-sm font-semibold text-ink">
+              <span>Чем грозит поддержка или подписка на уведомления?</span>
+              <span class="ml-3 text-xs text-crimson transition-transform group-open:rotate-45">+</span>
+            </summary>
+            <p class="mt-2.5 text-xs leading-relaxed text-inkSoft sm:text-sm">
+              Ничем. Это мирная культурная инициатива строго в рамках городского закона № 40-70. Подписка на уведомление внизу страницы ни к чему не обязывает, ваши контакты нигде не публикуются и используются только для одного сообщения, если Правительство Москвы вынесет вопрос на «Активный гражданин».
+            </p>
+          </details>
         </div>
       </div>
     </section>
@@ -363,25 +410,49 @@
     <section id="join" class="border-b border-rule bg-paperDark/45 py-14 sm:py-16">
       <div class="mx-auto max-w-5xl px-4 sm:px-6">
         <div class="grid gap-8 lg:grid-cols-12">
-          <div class="lg:col-span-5">
-            <div class="text-xs font-semibold uppercase tracking-[0.16em] text-crimson">Для деятелей культуры, организаций и депутатов</div>
-            <h2 class="mt-2 font-serif text-2xl font-bold text-ink sm:text-3xl">Единый бланк присоединения к обращению</h2>
-            <p class="mt-3 text-sm leading-relaxed text-inkSoft">
-              Чтобы поддержать открытое письмо, заполните короткие поля справа — текст единого бланка сформируется автоматически. Деятелям культуры достаточно отправить этот текст на почту (или опубликовать у себя ВКонтакте и прислать ссылку); организациям и депутатам — перенести текст на свой бланк и направить скан (PDF) до <strong>15 июля 2027 года</strong>.
-            </p>
+          <div class="lg:col-span-5 space-y-5">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-[0.16em] text-crimson">Для деятелей культуры, организаций и депутатов</div>
+              <h2 class="mt-2 font-serif text-2xl font-bold text-ink sm:text-3xl">Единый бланк присоединения к обращению</h2>
+            </div>
 
-            <div class="mt-6 border border-rule bg-[#FFFDF8] p-5">
-              <div class="text-xs font-semibold uppercase tracking-wider text-inkSoft">Почта для писем поддержки и СМИ</div>
-              <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
-                <a href="mailto:letter@vvma.ru" class="font-serif text-xl font-bold text-ink hover:text-crimson">letter@vvma.ru</a>
+            <!-- 3-Step Mini-Guide -->
+            <div class="border border-rule bg-[#FFFDF8] p-5">
+              <div class="text-xs font-semibold uppercase tracking-wider text-crimson">Как подать поддержку · 3 шага</div>
+              <ol class="mt-2.5 space-y-2 text-xs leading-relaxed text-inkSoft">
+                <li><strong class="text-ink">1. Заполните поля справа</strong> — текст бланка и тема письма сформируются автоматически под ваш статус.</li>
+                <li><strong class="text-ink">2. Скачайте бланк (.doc) или скопируйте</strong> — файл открывается в Word и Google Docs, чтобы сразу перенести на фирменный бланк.</li>
+                <li><strong class="text-ink">3. Отправьте до 15 июля 2027 года</strong> на <strong class="text-ink">letter@vvma.ru</strong> с темой: <code class="bg-paper px-1 py-0.5 text-[11px] text-ink">Поддержка: Площадь Маяковского — [ФИО / Организация]</code>.</li>
+              </ol>
+            </div>
+
+            <!-- Valid Support Criteria + What Happens Next -->
+            <div class="border border-rule bg-[#FFFDF8] p-5 space-y-3 text-xs leading-relaxed text-inkSoft">
+              <div>
+                <div class="font-semibold uppercase tracking-wider text-ink">Что считается валидной поддержкой</div>
+                <ul class="mt-1.5 space-y-1">
+                  <li>• <strong class="text-ink">Организации:</strong> текст на фирменном бланке с подписью руководителя, печатью (при наличии) и сканом в PDF.</li>
+                  <li>• <strong class="text-ink">Деятели культуры:</strong> письмо на <code class="bg-paper px-1 text-[11px] text-ink">letter@vvma.ru</code> или публичный пост ВКонтакте со ссылкой на него.</li>
+                  <li>• <strong class="text-ink">Депутаты:</strong> официальный бланк с подписью (скан PDF).</li>
+                </ul>
+              </div>
+              <div class="border-t border-rule pt-3">
+                <div class="font-semibold uppercase tracking-wider text-ink">Что будет после отправки</div>
+                <p class="mt-1">
+                  В течение 2–3 рабочих дней мы ответим на ваше письмо и подтвердим включение в реестр приложений к ходатайству. До 15 июля 2027 года сверим с вами точную формулировку подписи перед официальной регистрацией пакета 19 июля.
+                </p>
+              </div>
+            </div>
+
+            <div class="border border-rule bg-[#FFFDF8] p-4">
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-inkSoft">Почта для писем поддержки и СМИ</div>
+              <div class="mt-1.5 flex flex-wrap items-center justify-between gap-2">
+                <a href="mailto:letter@vvma.ru" class="font-serif text-lg font-bold text-ink hover:text-crimson">letter@vvma.ru</a>
                 <button id="copyEmailBtn" type="button"
                   class="border border-ink px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-ink transition-colors hover:bg-ink hover:text-paper">
                   Копировать
                 </button>
               </div>
-              <p class="mt-2 text-xs text-inkSoft">
-                Все подтверждённые письма поддержки будут включены в итоговый комплект документов, направляемый 19 июля 2027 года на официальную регистрацию в Комиссию при Правительстве Москвы.
-              </p>
             </div>
           </div>
 
@@ -396,6 +467,7 @@
                     <option value="org">Организация (театр, музей, фонд, союз)</option>
                     <option value="deputy">Депутат / общественный представитель</option>
                   </select>
+                  <p id="signerTypeHint" class="mt-1.5 text-xs text-inkSoft"></p>
                 </div>
                 <div>
                   <label for="signerName" class="block text-[11px] font-semibold uppercase tracking-wider text-inkSoft">ФИО или название организации</label>
@@ -415,19 +487,26 @@
               </div>
 
               <div class="mt-5 border border-rule bg-paper p-4 sm:p-5">
-                <div class="mb-2 text-[11px] font-semibold uppercase tracking-wider text-crimson">Готовый текст единого бланка</div>
+                <div class="mb-2 flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-[11px] font-semibold uppercase tracking-wider text-crimson">Готовый текст единого бланка</span>
+                  <span id="mailSubjectPreview" class="text-[11px] text-inkSoft"></span>
+                </div>
                 <pre id="unifiedBlankPreview" class="whitespace-pre-wrap font-serif text-sm leading-relaxed text-ink"></pre>
               </div>
 
               <div class="mt-4 flex flex-wrap items-center justify-end gap-2">
-                <button id="copyUnifiedBlankBtn" type="button"
-                  class="border border-ink bg-ink px-4 py-2 text-xs font-semibold uppercase tracking-wider text-paper transition-colors hover:bg-crimson hover:border-crimson">
-                  Скопировать бланк
+                <button id="downloadBlankDocBtn" type="button"
+                  class="border border-crimson bg-crimson px-4 py-2 text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-crimsonDark">
+                  Скачать бланк (.doc)
                 </button>
                 <a id="mailtoUnifiedBlankBtn" href="mailto:letter@vvma.ru"
-                  class="border border-ink px-4 py-2 text-xs font-semibold uppercase tracking-wider text-ink transition-colors hover:bg-ink hover:text-paper">
-                  Отправить на letter@vvma.ru
+                  class="border border-ink bg-ink px-4 py-2 text-xs font-semibold uppercase tracking-wider text-paper transition-colors hover:bg-crimson hover:border-crimson">
+                  Открыть письмо в почте
                 </a>
+                <button id="copyUnifiedBlankBtn" type="button"
+                  class="border border-ink px-4 py-2 text-xs font-semibold uppercase tracking-wider text-ink transition-colors hover:bg-ink hover:text-paper">
+                  Скопировать текст
+                </button>
               </div>
             </div>
           </div>
@@ -485,7 +564,7 @@
           <div class="flex flex-col justify-between border border-rule bg-[#FFFDF8] p-6">
             <div>
               <div class="text-xs font-semibold uppercase tracking-wider text-crimson">03 · Материалы для публикации</div>
-              <h3 class="mt-2 font-serif text-lg font-bold text-ink">Расскажите об инициативе у себя</h3>
+              <h3 class="mt-2 font-serif text-lg font-bold text-ink">Расскажите об инициативе</h3>
               <p class="mt-2 text-sm leading-relaxed text-inkSoft">
                 Скачайте готовый ZIP-архив с карточками под ВКонтакте (пост, горизонтальный баннер и сторис) и выверенным текстом со ссылкой на обращение — можно публиковать сразу.
               </p>
@@ -505,11 +584,16 @@
     <section id="notify" class="bg-ink py-14 text-paper sm:py-16">
       <div class="mx-auto max-w-4xl px-4 sm:px-6">
         <div class="text-center">
-          <div class="text-xs font-semibold uppercase tracking-[0.16em] text-crimson">Для жителей Москвы и сторонников инициативы</div>
+          <div class="text-xs font-semibold uppercase tracking-[0.16em] text-crimson">Для жителей Москвы · Чеклист участия</div>
           <h2 class="mt-2 font-serif text-2xl font-bold text-white sm:text-3xl">Узнать о старте голосования в «Активном гражданине»</h2>
           <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-paper/80">
-            Если Правительство Москвы вынесет вопрос на общегородское голосование, мы пришлём вам ровно одно уведомление со ссылкой на карточку голосования. Никакого спама.
+            Если Комиссия и Правительство Москвы вынесут вопрос на общегородское голосование, мы пришлём вам ровно одно уведомление со ссылкой на карточку голосования. Никакого спама.
           </p>
+          <div class="mx-auto mt-5 grid max-w-2xl gap-2.5 text-left text-xs text-paper/80 sm:grid-cols-3">
+            <div class="border border-white/15 bg-white/5 px-3.5 py-2.5"><strong class="text-white">Безопасно:</strong> это не петиция, ваши контакты нигде не публикуются.</div>
+            <div class="border border-white/15 bg-white/5 px-3.5 py-2.5"><strong class="text-white">Одно сообщение:</strong> напишем только при старте голосования, отписка в 1 клик.</div>
+            <div class="border border-white/15 bg-white/5 px-3.5 py-2.5"><strong class="text-white">По закону (152-ФЗ):</strong> хранение на серверах в РФ (DashaMail) или пуш ВК.</div>
+          </div>
         </div>
 
         <!-- Channel Switcher -->
@@ -672,15 +756,25 @@
 
       // Unified live-fillable support blank
       const signerType = document.getElementById('signerType');
+      const signerTypeHint = document.getElementById('signerTypeHint');
       const signerName = document.getElementById('signerName');
       const signerRole = document.getElementById('signerRole');
       const signerComment = document.getElementById('signerComment');
       const unifiedBlankPreview = document.getElementById('unifiedBlankPreview');
+      const mailSubjectPreview = document.getElementById('mailSubjectPreview');
       const mailtoUnifiedBlankBtn = document.getElementById('mailtoUnifiedBlankBtn');
+
+      const typeHints = {
+        person: 'Формат: достаточно отправить текст на letter@vvma.ru или опубликовать пост ВКонтакте и прислать ссылку.',
+        org: 'Формат: скачайте .doc, перенесите на фирменный бланк с подписью руководителя и печатью, пришлите скан PDF на letter@vvma.ru.',
+        deputy: 'Формат: скачайте .doc, оформите на официальном/депутатском бланке с подписью и пришлите скан PDF на letter@vvma.ru.'
+      };
 
       function renderUnifiedBlank() {
         const type = signerType.value;
-        const name = signerName.value.trim() || (type === 'org' ? '[Полное наименование организации]' : '[Имя Фамилия]');
+        signerTypeHint.textContent = typeHints[type] || '';
+        const rawName = signerName.value.trim();
+        const name = rawName || (type === 'org' ? '[Полное наименование организации]' : '[Имя Фамилия]');
         const role = signerRole.value.trim() || (type === 'org' ? '[Руководитель / город]' : type === 'deputy' ? '[Статус депутата / округ]' : '[Род деятельности / звание / город]');
         const comment = signerComment.value.trim();
         const subjectLine = type === 'org'
@@ -688,7 +782,8 @@
           : name + ' (' + role + ') поддерживает открытое коллективное обращение';
 
         let text =
-          'В Городскую межведомственную комиссию по наименованию территориальных единиц, улиц, станций метрополитена, организаций и других объектов города Москвы\n\n' +
+          'В Городскую межведомственную комиссию по наименованию территориальных единиц, улиц, станций метрополитена, организаций и других объектов города Москвы\n' +
+          'и Префекту Центрального административного округа города Москвы\n\n' +
           'БЛАНК ПОДДЕРЖКИ ОТКРЫТОГО ОБРАЩЕНИЯ\n\n' +
           subjectLine + ' о восстановлении для Триумфальной площади (ЦАО, Тверской район) исторического наименования «площадь Маяковского» как исключительного случая в порядке ст. 13 и ст. 15 Закона города Москвы от 08.10.1997 № 40-70 и проведении историко-культурной экспертизы, а также поддерживает проведение опроса жителей (в том числе через «Активный гражданин»), если Комиссия сочтёт это необходимым.\n';
 
@@ -696,14 +791,15 @@
           text += '\nКомментарий: «' + comment + '»\n';
         }
 
-        text += '\nПодтверждаю согласие на указание данного имени / наименования в итоговом коллективном обращении 19 июля 2027 года.\n\n' +
+        text += '\nПодтверждаю согласие на указание данного имени / наименования в итоговом пакете ходатайства, подаваемого на официальную регистрацию 19 июля 2027 года.\n\n' +
           'Подписант: ' + name + '\n' +
-          'Статус / реквизиты: ' + role;
+          'Статус / реквизиты: ' + role + '\n' +
+          'Дата: «___» ______________ 2027 г.        Подпись: ___________________';
 
         unifiedBlankPreview.textContent = text;
-        const mailSubject = encodeURIComponent('Поддержка открытого письма: Площадь Маяковского');
-        const mailBody = encodeURIComponent(text);
-        mailtoUnifiedBlankBtn.setAttribute('href', 'mailto:letter@vvma.ru?subject=' + mailSubject + '&body=' + mailBody);
+        const subjectText = 'Поддержка: Площадь Маяковского' + (rawName ? ' — ' + rawName : '');
+        mailSubjectPreview.textContent = 'Тема: ' + subjectText;
+        mailtoUnifiedBlankBtn.setAttribute('href', 'mailto:letter@vvma.ru?subject=' + encodeURIComponent(subjectText) + '&body=' + encodeURIComponent(text));
       }
 
       [signerType, signerName, signerRole, signerComment].forEach((el) => {
@@ -714,6 +810,31 @@
 
       document.getElementById('copyUnifiedBlankBtn').addEventListener('click', () => {
         copyText(unifiedBlankPreview.textContent.trim(), 'Единый бланк поддержки скопирован');
+      });
+
+      // Download filled blank as Word (.doc) file
+      document.getElementById('downloadBlankDocBtn').addEventListener('click', () => {
+        const plainText = unifiedBlankPreview.textContent.trim();
+        const escaped = plainText
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/\n/g, '<br/>');
+        const docHtml =
+          '<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">' +
+          '<head><meta charset="utf-8"><title>Бланк поддержки — Площадь Маяковского</title>' +
+          '<style>body{font-family:"Times New Roman",serif;font-size:12pt;line-height:1.5;margin:2cm;color:#111;}</style></head>' +
+          '<body><p>' + escaped + '</p></body></html>';
+        const blob = new Blob(['\ufeff', docHtml], { type: 'application/msword;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'blank-podderzhki-ploshchad-mayakovskogo.doc';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast('Бланк (.doc) скачан — отправьте скан на letter@vvma.ru');
       });
 
       // Copy letter text
